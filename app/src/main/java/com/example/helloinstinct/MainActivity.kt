@@ -9,7 +9,7 @@ class MainActivity : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         val text = TextView(this).apply {
-            text = "Hello from the cloud build!"
+            text = "Hello from the cloud build! (from my phone)"
             textSize = 22f
             gravity = Gravity.CENTER
         }

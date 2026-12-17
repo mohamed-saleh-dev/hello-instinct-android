@@ -15,7 +15,7 @@ class MainActivityTest {
     @Test
     fun screenShowsTheExpectedText() {
         ActivityScenario.launch(MainActivity::class.java).use {
-            onView(withText("Hello from the cloud build!"))
+            onView(withText("Hello from the cloud build! (from my phone)"))
                 .check(matches(isDisplayed()))
         }
     }
